@@ -6,7 +6,7 @@ Features
 Trending Content: Displays trending movies and TV shows.
 Category Filtering: Filter by categories such as "Movies", "TV Shows", or "All".
 Duration Selection: View trends based on daily or weekly updates.
-Infinite Scrolling: Loads content dynamically as the user scrolls down.
+Infinite Scrolling: Loads content dynamically as the user scrolls down. 
 Responsive Design: (Planned for future updates)
 Live Demo
 Check out the live application here: Movie App
@@ -45,4 +45,5 @@ git commit -m "Add new feature"
 Push to the branch:
 git push origin feature-name
 Open a pull request.
+
 
